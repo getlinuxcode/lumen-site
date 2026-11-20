@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumen Media</title>
+  <meta name="description" content="Lumen Media — vos films et séries Jellyfin, Plex et Emby sur iPhone, iPad et Apple TV.">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
+  <script src="story.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/icon.png" alt="">Lumen Media</a>
+      <nav>
+        <a href="./" aria-current="page"><span lang="fr">Accueil</span><span lang="en">Home</span></a>
+        <a href="support.html"><span lang="fr">Assistance</span><span lang="en">Support</span></a>
+        <a href="privacy.html"><span lang="fr">Confidentialité</span><span lang="en">Privacy</span></a>
+        <button class="lang-switch" data-lang-switch type="button">English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <img class="icon" src="assets/icon-512.png" alt="Lumen Media">
+      <h1 lang="fr">Votre cinéma, partout chez vous.</h1>
+      <h1 lang="en">Your own cinema, everywhere at home.</h1>
+      <p class="lead" lang="fr">Lumen Media transforme votre bibliothèque Jellyfin, Plex ou Emby en une véritable salle de cinéma sur iPhone, iPad et Apple TV.</p>
+      <p class="lead" lang="en">Lumen Media turns your Jellyfin, Plex or Emby library into a true movie theater on iPhone, iPad and Apple TV.</p>
+      <a class="cta" href="#">
+        <span lang="fr">Bientôt sur l’App Store · Gratuit</span><span lang="en">Coming soon to the App Store · Free</span>
+      </a>
+      <p class="note" lang="fr">iPhone · iPad · Apple TV · iPhone Duo</p>
+      <p class="note" lang="en">iPhone · iPad · Apple TV · iPhone Duo</p>
+      <p class="free-badge">
+        <span lang="fr"><b>100 % gratuit</b> · sans pub, sans abonnement</span>
+        <span lang="en"><b>100% free</b> · no ads, no subscription</span>
+      </p>
+    </section>
+
+    <!-- Feature tour: a 3D iPhone travels from one side to the other as the page scrolls. -->
+    <section class="story" data-story style="--steps: 6">
+      <div class="stage">
+        <div class="phone-scene">
+          <div class="phone-float"><div class="phone" data-phone>
+            <div class="phone-edge" aria-hidden="true"></div>
+            <div class="phone-back" aria-hidden="true"><img src="assets/icon.png" alt=""></div>
+            <div class="phone-front">
+              <div class="phone-screen">
+                <img lang="fr" data-screen="0" src="assets/screens/1-home-fr.jpg" alt="Accueil de Lumen Media">
+                <img lang="en" data-screen="0" src="assets/screens/1-home-en.jpg" alt="Lumen Media home screen">
+                <img lang="fr" data-screen="1" src="assets/screens/2-detail-fr.jpg" alt="Fiche d’un film" loading="lazy">
+                <img lang="en" data-screen="1" src="assets/screens/2-detail-en.jpg" alt="A movie page" loading="lazy">
+                <img lang="fr" data-screen="2" src="assets/screens/3-browse-fr.jpg" alt="Bibliothèque de films" loading="lazy">
+                <img lang="en" data-screen="2" src="assets/screens/3-browse-en.jpg" alt="Movie library" loading="lazy">
+                <img lang="fr" data-screen="3" src="assets/screens/4-watchlist-fr.jpg" alt="Ma liste" loading="lazy">
+                <img lang="en" data-screen="3" src="assets/screens/4-watchlist-en.jpg" alt="My List" loading="lazy">
+                <img lang="fr" data-screen="4" src="assets/screens/5-calendar-fr.jpg" alt="Calendrier des sorties" loading="lazy">
+                <img lang="en" data-screen="4" src="assets/screens/5-calendar-en.jpg" alt="Release calendar" loading="lazy">
+                <div class="mock mock-home" data-screen="5" aria-hidden="true">
+                  <div class="m-status"><span>9:41</span></div>
+                  <div class="w w-continue">
+                    <div class="w-hero" style="background-image:url(assets/demo/sintel-wide.jpg)"><small><span lang="fr">8 min restantes</span><span lang="en">8 min left</span></small><i style="--p:.82"></i></div>
+                    <div class="w-hero" style="background-image:url(assets/demo/spring-wide.jpg)"><small><span lang="fr">Épisode suivant</span><span lang="en">Up next</span></small><i style="--p:.35"></i></div>
+                  </div>
+                  <p class="w-label">Lumen</p>
+                  <div class="w w-upcoming">
+                    <p><span lang="fr">Prochaines sorties</span><span lang="en">Coming Up</span></p>
+                    <div class="w-row"><img src="assets/demo/agent.jpg" alt=""><div><b>Agent 327</b><small><em><span lang="fr">Auj.</span><span lang="en">Today</span></em> · <span lang="fr">Épisode 4</span><span lang="en">Episode 4</span></small></div></div>
+                    <div class="w-row"><img src="assets/demo/cosmos.jpg" alt=""><div><b>Cosmos Laundromat</b><small><em><span lang="fr">Demain</span><span lang="en">Tomorrow</span></em> · <span lang="fr">Épisode 2</span><span lang="en">Episode 2</span></small></div></div>
+                  </div>
+                  <p class="w-label">Lumen</p>
+                  <div class="m-apps"><span></span><span></span><span class="lumen"></span><span></span></div>
+                  <div class="m-dock"><span></span><span></span><span></span><span></span></div>
+                </div>
+                <div class="island" aria-hidden="true"></div>
+                <div class="glare" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div></div>
+          <div class="phone-shadow" aria-hidden="true"></div>
+        </div>
+        <div class="captions">
+          <article class="caption" data-caption="0">
+            <p class="kicker"><span lang="fr">Accueil</span><span lang="en">Home</span></p>
+            <h2 lang="fr">Votre bibliothèque, sublimée.</h2>
+            <h2 lang="en">Your library, beautifully presented.</h2>
+            <p lang="fr">Grandes affiches, logos des titres et « Continuer à regarder » : vous reprenez le bon épisode en un geste.</p>
+            <p lang="en">Big artwork, title logos and “Continue Watching”: pick up the right episode in one tap.</p>
+          </article>
+          <article class="caption" data-caption="1">
+            <p class="kicker"><span lang="fr">Fiches</span><span lang="en">Title pages</span></p>
+            <h2 lang="fr">Tout savoir avant d’appuyer sur Lecture.</h2>
+            <h2 lang="en">Everything you want before you press Play.</h2>
+            <p lang="fr">Résumé, distribution, bandes-annonces et formats Dolby Vision ou Atmos affichés d’un coup d’œil.</p>
+            <p lang="en">Synopsis, cast, trailers, and Dolby Vision or Atmos formats at a glance.</p>
+          </article>
+          <article class="caption" data-caption="2">
+            <p class="kicker"><span lang="fr">Explorer</span><span lang="en">Browse</span></p>
+            <h2 lang="fr">Films et séries, rangés comme il faut.</h2>
+            <h2 lang="en">Movies and shows, neatly organised.</h2>
+            <p lang="fr">Jellyfin, Plex ou Emby : triez, filtrez et retrouvez n’importe quel titre en quelques secondes.</p>
+            <p lang="en">Jellyfin, Plex or Emby: sort, filter and find any title in seconds.</p>
+          </article>
+          <article class="caption" data-caption="3">
+            <p class="kicker"><span lang="fr">Ma liste</span><span lang="en">My List</span></p>
+            <h2 lang="fr">Gardez vos envies sous la main.</h2>
+            <h2 lang="en">Keep what you want to watch close.</h2>
+            <p lang="fr">Ajoutez un film ou une série en un geste, retrouvez-les sur tous vos appareils, synchronisés avec votre watchlist Plex.</p>
+            <p lang="en">Add a movie or show in one tap and find it on all your devices, synced with your Plex watchlist.</p>
+          </article>
+          <article class="caption" data-caption="4">
+            <p class="kicker"><span lang="fr">Calendrier</span><span lang="en">Calendar</span></p>
+            <h2 lang="fr">Toutes vos sorties, jour par jour.</h2>
+            <h2 lang="en">Every release, day by day.</h2>
+            <p lang="fr">Nouveaux épisodes et films attendus de Ma liste, réunis dans un calendrier. Vous savez toujours quoi regarder ce soir.</p>
+            <p lang="en">New episodes and upcoming movies from My List, together in one calendar. You always know what’s on tonight.</p>
+          </article>
+          <article class="caption" data-caption="5">
+            <p class="kicker"><span lang="fr">Widgets et Top Shelf</span><span lang="en">Widgets and Top Shelf</span></p>
+            <h2 lang="fr">Votre prochain épisode, dès l’écran d’accueil.</h2>
+            <h2 lang="en">Your next episode, right on your Home Screen.</h2>
+            <p lang="fr">Reprenez la lecture ou découvrez les prochaines sorties sans ouvrir l’app. Sur Apple TV, tout s’affiche en haut de l’écran d’accueil.</p>
+            <p lang="en">Resume playback or check upcoming releases without opening the app. On Apple TV, it all appears at the top of the Home Screen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="free wrap">
+      <h2 lang="fr">100 % gratuit.</h2>
+      <h2 lang="en">100% free.</h2>
+      <p lang="fr">Toutes les fonctionnalités, sur iPhone, iPad et Apple TV. Sans publicité, sans abonnement : il suffit de votre serveur.</p>
+      <p lang="en">Every feature, on iPhone, iPad and Apple TV. No ads, no subscription: all you need is your server.</p>
+    </section>
+
+    <section class="showcase wrap">
+      <img lang="fr" src="assets/hero-fr.jpg" alt="Lumen Media sur Apple TV, iPad et iPhone">
+      <img lang="en" src="assets/hero-en.jpg" alt="Lumen Media on Apple TV, iPad and iPhone">
+    </section>
+
+    <section class="grid wrap">
+      <div class="card">
+        <span class="glyph" aria-hidden="true">✦</span>
+        <h3 lang="fr">Une image éblouissante</h3><h3 lang="en">Stunning picture</h3>
+        <p lang="fr">4K HDR et Dolby Vision, des couleurs éclatantes et des noirs profonds.</p>
+        <p lang="en">4K HDR and Dolby Vision, vivid colors and deep blacks.</p>
+      </div>
+      <div class="card">
+        <span class="glyph" aria-hidden="true">◎</span>
+        <h3 lang="fr">Un son qui vous enveloppe</h3><h3 lang="en">Sound that surrounds you</h3>
+        <p lang="fr">Dolby Atmos et DTS:X avec leurs hauteurs, et un son sans perte.</p>
+        <p lang="en">Dolby Atmos and DTS:X with their heights, and lossless sound.</p>
+      </div>
+      <div class="card">
+        <span class="glyph" aria-hidden="true">↻</span>
+        <h3 lang="fr">Reprenez où vous en étiez</h3><h3 lang="en">Pick up where you left off</h3>
+        <p lang="fr">Le bon épisode, tout de suite. Génériques passés d’un geste.</p>
+        <p lang="en">The right episode, right away. Credits skipped with a tap.</p>
+      </div>
+      <div class="card">
+        <span class="glyph" aria-hidden="true">☰</span>
+        <h3 lang="fr">Ma liste et calendrier</h3><h3 lang="en">My List and calendar</h3>
+        <p lang="fr">Suivez les sorties à venir, synchronisées avec votre watchlist Plex.</p>
+        <p lang="en">Follow upcoming releases, synced with your Plex watchlist.</p>
+      </div>
+      <div class="card">
+        <span class="glyph" aria-hidden="true">⌘</span>
+        <h3 lang="fr">Une app, tous vos écrans</h3><h3 lang="en">One app, all your screens</h3>
+        <p lang="fr">Synchronisation iCloud, Apple TV connectée d’un scan, SharePlay.</p>
+        <p lang="en">iCloud sync, Apple TV connected with a scan, SharePlay.</p>
+      </div>
+      <div class="card">
+        <span class="glyph" aria-hidden="true">⊘</span>
+        <h3 lang="fr">Aucun contenu fourni</h3><h3 lang="en">No content provided</h3>
+        <p lang="fr">Lumen lit uniquement les films et séries de votre propre serveur.</p>
+        <p lang="en">Lumen only plays the movies and shows from your own server.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Lumen Media</span>
+      <a href="support.html"><span lang="fr">Assistance</span><span lang="en">Support</span></a>
+      <a href="privacy.html"><span lang="fr">Confidentialité</span><span lang="en">Privacy</span></a>
+      <span lang="fr">Images de démonstration : films libres de la Blender Foundation (CC BY).</span>
+      <span lang="en">Demo images: open movies by the Blender Foundation (CC BY).</span>
+    </div>
+  </footer>
+</body>
+</html>
