@@ -7,7 +7,7 @@
   <meta name="description" content="Lumen Media — vos films et séries Jellyfin, Plex et Emby sur iPhone, iPad et Apple TV.">
   <link rel="icon" href="assets/icon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=1.1">
   <script src="lang.js"></script>
   <script src="story.js" defer></script>
 </head>
@@ -19,27 +19,38 @@
         <a href="./" aria-current="page"><span lang="fr">Accueil</span><span lang="en">Home</span></a>
         <a href="support.html"><span lang="fr">Assistance</span><span lang="en">Support</span></a>
         <a href="privacy.html"><span lang="fr">Confidentialité</span><span lang="en">Privacy</span></a>
+        <a href="terms.html"><span lang="fr">Conditions</span><span lang="en">Terms</span></a>
         <button class="lang-switch" data-lang-switch type="button">English</button>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero wrap">
-      <img class="icon" src="assets/icon-512.png" alt="Lumen Media">
+    <section class="hero">
+      <div class="wrap">
+      <img class="icon" src="assets/icon-512.png" alt="">
       <h1 lang="fr">Votre cinéma, partout chez vous.</h1>
       <h1 lang="en">Your own cinema, everywhere at home.</h1>
-      <p class="lead" lang="fr">Lumen Media transforme votre bibliothèque Jellyfin, Plex ou Emby en une véritable salle de cinéma sur iPhone, iPad et Apple TV.</p>
-      <p class="lead" lang="en">Lumen Media turns your Jellyfin, Plex or Emby library into a true movie theater on iPhone, iPad and Apple TV.</p>
-      <a class="cta" href="#">
-        <span lang="fr">Bientôt sur l’App Store · Gratuit</span><span lang="en">Coming soon to the App Store · Free</span>
-      </a>
-      <p class="note" lang="fr">iPhone · iPad · Apple TV · iPhone Duo</p>
-      <p class="note" lang="en">iPhone · iPad · Apple TV · iPhone Duo</p>
-      <p class="free-badge">
-        <span lang="fr"><b>100 % gratuit</b> · sans pub, sans abonnement</span>
-        <span lang="en"><b>100% free</b> · no ads, no subscription</span>
-      </p>
+      <p class="lead" lang="fr">Vos films et séries Jellyfin, Plex ou Emby, mis en scène comme au cinéma sur iPhone, iPad et Apple TV.</p>
+      <p class="lead" lang="en">Your Jellyfin, Plex or Emby movies and shows, staged like the cinema on iPhone, iPad and Apple TV.</p>
+      <a class="cta" href="https://apps.apple.com/app/id6836352014"><span lang="fr">Télécharger sur l’App Store</span><span lang="en">Download on the App Store</span></a>
+      <p class="note" lang="fr">Regarder est gratuit, sans publicité. Lumen Pro est facultatif.</p>
+      <p class="note" lang="en">Watching is free, with no ads. Lumen Pro is optional.</p>
+      </div>
+      <div class="devices">
+        <div class="tv">
+          <img lang="fr" src="assets/screens/tv-home-fr.jpg" alt="Accueil de Lumen Media sur Apple TV">
+          <img lang="en" src="assets/screens/tv-home-en.jpg" alt="Lumen Media home on Apple TV">
+        </div>
+        <div class="ipad">
+          <img lang="fr" src="assets/screens/ipad-detail-fr.jpg" alt="Fiche d’un film sur iPad">
+          <img lang="en" src="assets/screens/ipad-detail-en.jpg" alt="A movie page on iPad">
+        </div>
+        <div class="mini-phone">
+          <img lang="fr" src="assets/screens/3-browse-fr.jpg" alt="Bibliothèque de films sur iPhone">
+          <img lang="en" src="assets/screens/3-browse-en.jpg" alt="Movie library on iPhone">
+        </div>
+      </div>
     </section>
 
     <!-- Feature tour: a 3D iPhone travels from one side to the other as the page scrolls. -->
@@ -131,51 +142,73 @@
       </div>
     </section>
 
-    <section class="free wrap">
-      <h2 lang="fr">100 % gratuit.</h2>
-      <h2 lang="en">100% free.</h2>
-      <p lang="fr">Toutes les fonctionnalités, sur iPhone, iPad et Apple TV. Sans publicité, sans abonnement : il suffit de votre serveur.</p>
-      <p lang="en">Every feature, on iPhone, iPad and Apple TV. No ads, no subscription: all you need is your server.</p>
+    <section class="big wrap">
+      <h2 lang="fr">Le grand écran d’abord.</h2>
+      <h2 lang="en">The big screen first.</h2>
+      <p class="lead" lang="fr">Sur Apple TV, chaque section s’ouvre en plein écran sur vos titres. Lancez la lecture, l’image prend toute la place.</p>
+      <p class="lead" lang="en">On Apple TV, every section opens full screen on your titles. Press Play and the picture takes over.</p>
+      <div class="tv">
+          <img lang="fr" src="assets/screens/tv-browse-fr.jpg" alt="La section Films sur Apple TV" loading="lazy">
+          <img lang="en" src="assets/screens/tv-browse-en.jpg" alt="The Movies section on Apple TV" loading="lazy">
+      </div>
+      <div class="tv">
+          <img lang="fr" src="assets/screens/tv-player-fr.jpg" alt="Le lecteur sur Apple TV" loading="lazy">
+          <img lang="en" src="assets/screens/tv-player-en.jpg" alt="The player on Apple TV" loading="lazy">
+      </div>
     </section>
 
-    <section class="showcase wrap">
-      <img lang="fr" src="assets/hero-fr.jpg" alt="Lumen Media sur Apple TV, iPad et iPhone">
-      <img lang="en" src="assets/hero-en.jpg" alt="Lumen Media on Apple TV, iPad and iPhone">
+    <section class="ask wrap">
+      <h2 lang="fr">Demandez à Lumen.</h2>
+      <h2 lang="en">Ask Lumen.</h2>
+      <p class="lead" lang="fr">Décrivez un film, même vaguement. Retrouvez une scène, rappelez-vous qui est qui, ou reprenez une série sans avoir perdu le fil.</p>
+      <p class="lead" lang="en">Describe a movie, even vaguely. Find a scene, remember who’s who, or come back to a show without losing the thread.</p>
+      <p class="note" lang="fr">Inclus dans Lumen Pro. Fonctionne avec Google Gemini et votre propre clé, à créer sur aistudio.google.com.</p>
+      <p class="note" lang="en">Included in Lumen Pro. Works with Google Gemini and your own key, created at aistudio.google.com.</p>
+    </section>
+
+    <section class="plans wrap">
+      <div class="plan">
+        <h3 lang="fr">Gratuit</h3>
+      <h3 lang="en">Free</h3>
+        <ul lang="fr"><li>Tous vos films et séries, sans publicité</li><li>4K HDR, Dolby Vision, Dolby Atmos et DTS:X</li><li>TV en direct et guide</li><li>Ma liste, calendrier et widgets</li><li>Synchronisation iCloud</li></ul>
+        <ul lang="en"><li>All your movies and shows, with no ads</li><li>4K HDR, Dolby Vision, Dolby Atmos and DTS:X</li><li>Live TV and guide</li><li>My List, calendar and widgets</li><li>iCloud sync</li></ul>
+      </div>
+      <div class="plan pro">
+        <h3>Lumen Pro</h3>
+        <ul lang="fr"><li>Accueil à votre façon et rangées prêtes à l’emploi</li><li>Demander à Lumen et rangées Gemini</li><li>Démarrage instantané et sous-titres en ligne</li><li>SharePlay, Replay TV et télécommande Apple Watch</li><li>Demandes Seerr illimitées, export Letterboxd</li></ul>
+        <ul lang="en"><li>Home your way, with ready-made rows</li><li>Ask Lumen and Gemini rows</li><li>Instant start and online subtitles</li><li>SharePlay, TV recordings and Apple Watch remote</li><li>Unlimited Seerr requests, Letterboxd export</li></ul>
+        <p class="note" lang="fr">Au mois ou à l’année, compatible avec le partage familial. Prix affichés dans l’app.</p>
+      <p class="note" lang="en">Monthly or yearly, with Family Sharing. Prices are shown in the app.</p>
+      </div>
     </section>
 
     <section class="grid wrap">
       <div class="card">
-        <span class="glyph" aria-hidden="true">✦</span>
         <h3 lang="fr">Une image éblouissante</h3><h3 lang="en">Stunning picture</h3>
         <p lang="fr">4K HDR et Dolby Vision, des couleurs éclatantes et des noirs profonds.</p>
         <p lang="en">4K HDR and Dolby Vision, vivid colors and deep blacks.</p>
       </div>
       <div class="card">
-        <span class="glyph" aria-hidden="true">◎</span>
         <h3 lang="fr">Un son qui vous enveloppe</h3><h3 lang="en">Sound that surrounds you</h3>
         <p lang="fr">Dolby Atmos et DTS:X avec leurs hauteurs, et un son sans perte.</p>
         <p lang="en">Dolby Atmos and DTS:X with their heights, and lossless sound.</p>
       </div>
       <div class="card">
-        <span class="glyph" aria-hidden="true">↻</span>
         <h3 lang="fr">Reprenez où vous en étiez</h3><h3 lang="en">Pick up where you left off</h3>
         <p lang="fr">Le bon épisode, tout de suite. Génériques passés d’un geste.</p>
         <p lang="en">The right episode, right away. Credits skipped with a tap.</p>
       </div>
       <div class="card">
-        <span class="glyph" aria-hidden="true">☰</span>
         <h3 lang="fr">Ma liste et calendrier</h3><h3 lang="en">My List and calendar</h3>
         <p lang="fr">Suivez les sorties à venir, synchronisées avec votre watchlist Plex.</p>
         <p lang="en">Follow upcoming releases, synced with your Plex watchlist.</p>
       </div>
       <div class="card">
-        <span class="glyph" aria-hidden="true">⌘</span>
         <h3 lang="fr">Une app, tous vos écrans</h3><h3 lang="en">One app, all your screens</h3>
-        <p lang="fr">Synchronisation iCloud, Apple TV connectée d’un scan, SharePlay.</p>
-        <p lang="en">iCloud sync, Apple TV connected with a scan, SharePlay.</p>
+        <p lang="fr">Synchronisation iCloud, Apple TV connectée d’un scan.</p>
+        <p lang="en">iCloud sync, Apple TV connected with a scan.</p>
       </div>
       <div class="card">
-        <span class="glyph" aria-hidden="true">⊘</span>
         <h3 lang="fr">Aucun contenu fourni</h3><h3 lang="en">No content provided</h3>
         <p lang="fr">Lumen lit uniquement les films et séries de votre propre serveur.</p>
         <p lang="en">Lumen only plays the movies and shows from your own server.</p>
@@ -188,6 +221,7 @@
       <span>© 2026 Lumen Media</span>
       <a href="support.html"><span lang="fr">Assistance</span><span lang="en">Support</span></a>
       <a href="privacy.html"><span lang="fr">Confidentialité</span><span lang="en">Privacy</span></a>
+      <a href="terms.html"><span lang="fr">Conditions</span><span lang="en">Terms</span></a>
       <span lang="fr">Images de démonstration : films libres de la Blender Foundation (CC BY).</span>
       <span lang="en">Demo images: open movies by the Blender Foundation (CC BY).</span>
     </div>

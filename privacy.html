@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Confidentialité · Lumen Media</title>
   <link rel="icon" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=1.1">
   <script src="lang.js"></script>
 </head>
 <body>
@@ -16,6 +16,7 @@
         <a href="./"><span lang="fr">Accueil</span><span lang="en">Home</span></a>
         <a href="support.html"><span lang="fr">Assistance</span><span lang="en">Support</span></a>
         <a href="privacy.html" aria-current="page"><span lang="fr">Confidentialité</span><span lang="en">Privacy</span></a>
+        <a href="terms.html"><span lang="fr">Conditions</span><span lang="en">Terms</span></a>
         <button class="lang-switch" data-lang-switch type="button">English</button>
       </nav>
     </div>
@@ -25,7 +26,7 @@
     <!-- ===== Français ===== -->
     <div lang="fr">
       <h1>Politique de confidentialité</h1>
-      <p class="updated">Dernière mise à jour : 19 novembre 2026</p>
+      <p class="updated">Dernière mise à jour : 6 décembre 2026</p>
 
       <div class="box"><p><strong>En bref :</strong> Lumen ne collecte aucune donnée personnelle. Pas de compte Lumen, pas de publicité, pas de mesure d’audience, pas de pistage. Vos données restent sur vos appareils, dans votre iCloud et sur vos propres serveurs.</p></div>
 
@@ -51,14 +52,22 @@
         <tr><td>TheIntroDB, IntroDB, AniSkip</td><td>Repérage des génériques et résumés à passer</td></tr>
         <tr><td>YouTube</td><td>Lecture des bandes-annonces, à votre demande</td></tr>
         <tr><td>Plex (plex.tv)</td><td>Connexion et synchronisation de la watchlist, si vous utilisez Plex</td></tr>
-        <tr><td>Google Gemini</td><td>Rangées intelligentes, uniquement si vous saisissez votre propre clé ; des titres de votre bibliothèque sont alors envoyés pour générer les suggestions</td></tr>
+        <tr><td>Google Gemini</td><td>Fonctionnalités IA de Lumen Pro, uniquement avec votre propre clé (voir ci-dessous)</td></tr>
         <tr><td>Seerr</td><td>Demandes de contenu, uniquement vers le serveur Seerr que vous configurez</td></tr>
       </table>
+
+      <h2>Fonctionnalités IA (Google Gemini)</h2>
+      <p>Les fonctionnalités IA de Lumen Pro (Demander à Lumen, rangées Gemini, « Previously on… », « Où en étais-je ? », bilan de saison, « Une question ? », « Trouver une scène », « Qui est qui ? ») ne fonctionnent qu’avec une clé Gemini que vous saisissez vous-même. Les requêtes partent directement de votre appareil vers Google, sous votre propre compte, sans passer par le développeur. Selon la fonctionnalité, elles contiennent : votre question ou description, des titres de votre bibliothèque ou de votre historique, et pour les fonctionnalités du lecteur, le titre en cours, votre position et le texte des sous-titres du passage concerné. Aucune image ni aucun son de la vidéo n’est envoyé. Ces données sont alors soumises aux <a href="https://ai.google.dev/gemini-api/terms">conditions de l’API Gemini</a> de Google. Chaque fonctionnalité, ou toute l’IA, se désactive dans Réglages.</p>
+
+      <h2>Abonnement Lumen Pro</h2>
+      <p>Les achats et abonnements sont traités entièrement par Apple via l’App Store. Le développeur ne reçoit ni votre nom, ni votre adresse e-mail, ni vos moyens de paiement : Lumen vérifie seulement auprès d’Apple, sur l’appareil, si un abonnement est actif pour votre identifiant Apple (ou votre groupe de partage familial).</p>
 
       <h2>Autorisations</h2>
       <ul>
         <li><strong>Réseau local</strong> : trouver et joindre vos serveurs et votre Apple TV.</li>
         <li><strong>Appareil photo</strong> : scanner le code affiché par votre Apple TV. Aucune image n’est enregistrée ni envoyée.</li>
+        <li><strong>Micro et reconnaissance vocale</strong> : poser une question à voix haute. La parole est transcrite sur l’appareil quand c’est possible ; seul le texte obtenu est utilisé, aucun enregistrement n’est conservé.</li>
+        <li><strong>Calendrier</strong> : ajouter une date de sortie à votre calendrier, uniquement quand vous le demandez.</li>
       </ul>
 
       <h2>Enfants</h2>
@@ -71,7 +80,7 @@
     <!-- ===== English ===== -->
     <div lang="en">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: November 19, 2026</p>
+      <p class="updated">Last updated: December 6, 2026</p>
 
       <div class="box"><p><strong>In short:</strong> Lumen collects no personal data. No Lumen account, no ads, no analytics, no tracking. Your data stays on your devices, in your iCloud and on your own servers.</p></div>
 
@@ -97,14 +106,22 @@
         <tr><td>TheIntroDB, IntroDB, AniSkip</td><td>Finding intros and recaps to skip</td></tr>
         <tr><td>YouTube</td><td>Playing trailers, when you ask</td></tr>
         <tr><td>Plex (plex.tv)</td><td>Sign-in and watchlist sync, if you use Plex</td></tr>
-        <tr><td>Google Gemini</td><td>Smart rows, only if you enter your own key; titles from your library are then sent to generate suggestions</td></tr>
+        <tr><td>Google Gemini</td><td>Lumen Pro AI features, only with your own key (see below)</td></tr>
         <tr><td>Seerr</td><td>Content requests, only to the Seerr server you set up</td></tr>
       </table>
+
+      <h2>AI features (Google Gemini)</h2>
+      <p>Lumen Pro’s AI features (Ask Lumen, Gemini rows, “Previously on…”, “Where was I?”, season recap, “A question?”, “Find a scene”, “Who’s who?”) only work with a Gemini key you enter yourself. Requests go straight from your device to Google, under your own account, never through the developer. Depending on the feature, they contain: your question or description, titles from your library or history, and for player features, the current title, your position and the subtitle text of the passage concerned. No picture or sound from the video is sent. That data is then subject to Google’s <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>. Each feature, or all of the AI, can be turned off in Settings.</p>
+
+      <h2>Lumen Pro subscription</h2>
+      <p>Purchases and subscriptions are handled entirely by Apple through the App Store. The developer receives neither your name, nor your email address, nor your payment details: Lumen only checks with Apple, on the device, whether a subscription is active for your Apple Account (or your Family Sharing group).</p>
 
       <h2>Permissions</h2>
       <ul>
         <li><strong>Local network</strong>: find and reach your servers and your Apple TV.</li>
         <li><strong>Camera</strong>: scan the code shown by your Apple TV. No image is stored or sent.</li>
+        <li><strong>Microphone and speech recognition</strong>: ask a question out loud. Speech is transcribed on the device when possible; only the resulting text is used, and no recording is kept.</li>
+        <li><strong>Calendar</strong>: add a release date to your calendar, only when you ask.</li>
       </ul>
 
       <h2>Children</h2>
@@ -120,6 +137,7 @@
       <span>© 2026 Lumen Media</span>
       <a href="./"><span lang="fr">Accueil</span><span lang="en">Home</span></a>
       <a href="support.html"><span lang="fr">Assistance</span><span lang="en">Support</span></a>
+      <a href="terms.html"><span lang="fr">Conditions</span><span lang="en">Terms</span></a>
     </div>
   </footer>
 </body>
